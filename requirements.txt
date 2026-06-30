@@ -2,3 +2,6 @@ streamlit
 feedparser
 yfinance
 pandas
+numpy
+requests
+streamlit-autorefresh
